@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="32f13728-2602-4e30-ae8e-f2e03d1b72c1" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectId" id="2nske3D1nhlkg7UiaV9c42jHHNS" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="DefaultHtmlFileTemplate" value="HTML File" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ServiceViewManager">
+    <option name="viewStates">
+      <list>
+        <serviceView>
+          <treeState>
+            <expand />
+            <select />
+          </treeState>
+        </serviceView>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="32f13728-2602-4e30-ae8e-f2e03d1b72c1" name="Default Changelist" comment="" />
+      <created>1706261767123</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1706261767123</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="405" y="171" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1747135785281">
+      <screen x="0" y="0" width="1366" height="720" />
+    </state>
+    <state x="405" y="171" key="#com.intellij.fileTypes.FileTypeChooser/0.0.1366.720@0.0.1366.720" timestamp="1747135785281" />
+    <state x="463" y="119" key="FileChooserDialogImpl" timestamp="1746876445103">
+      <screen x="0" y="0" width="1366" height="720" />
+    </state>
+    <state x="463" y="119" key="FileChooserDialogImpl/0.0.1366.720@0.0.1366.720" timestamp="1746876445103" />
+    <state x="390" y="189" key="com.intellij.ide.util.TipDialog" timestamp="1753159729412">
+      <screen x="0" y="0" width="1366" height="720" />
+    </state>
+    <state x="390" y="189" key="com.intellij.ide.util.TipDialog/0.0.1366.720@0.0.1366.720" timestamp="1753159729412" />
+  </component>
+</project>
